@@ -1,0 +1,6 @@
+node_modules/
+.playwright-cli/
+data/*.jsonl
+data/hermes.json
+data/sources.json
+.DS_Store

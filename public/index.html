@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>通信标准与 AI-RAN 资讯时间线</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">R</div>
+          <div>
+            <h1>RAN Intel</h1>
+            <p>3GPP / O-RAN / AI-RAN</p>
+          </div>
+        </div>
+
+        <section class="panel">
+          <h2>搜索</h2>
+          <input id="searchInput" type="search" placeholder="标题、摘要、标签、链接" />
+          <div class="grid two">
+            <select id="sourceFilter"></select>
+            <select id="typeFilter">
+              <option value="">全部类型</option>
+              <option value="standard">标准</option>
+              <option value="paper">论文</option>
+              <option value="news">新闻</option>
+              <option value="patent">专利</option>
+              <option value="wechat">公众号</option>
+            </select>
+          </div>
+          <select id="tagFilter"></select>
+        </section>
+
+        <section class="panel manage-only">
+          <div class="section-title">
+            <h2>Source</h2>
+            <button id="refreshButton" title="立即同步" type="button">同步</button>
+          </div>
+          <form id="sourceForm">
+            <input name="name" placeholder="名称，例如 3GPP RAN News" required />
+            <select name="type">
+              <option value="website">网站</option>
+              <option value="rss">RSS/Atom</option>
+              <option value="paper">论文源</option>
+              <option value="wechat_link">公众号链接</option>
+            </select>
+            <input name="url" placeholder="https://..." required />
+            <input name="query" placeholder="检索词，可选" />
+            <input name="tags" placeholder="标签，逗号分隔，例如 3GPP,RAN1" />
+            <button type="submit">添加并同步</button>
+          </form>
+        </section>
+
+        <section class="panel manage-only">
+          <h2>Hermes</h2>
+          <div id="hermesBox" class="meta-list"></div>
+        </section>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <h2>资讯时间线</h2>
+            <p id="summaryLine">加载中</p>
+          </div>
+          <div class="toolbar manage-only">
+            <button id="localSyncButton" title="本地直接抓取">本地同步</button>
+            <button id="hermesRunButton" title="触发 Hermes cron">Hermes Run</button>
+          </div>
+        </header>
+
+        <section id="timeline" class="timeline"></section>
+      </main>
+    </div>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>

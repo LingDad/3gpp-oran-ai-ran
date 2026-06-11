@@ -1,0 +1,41 @@
+[
+  {
+    "id": "src-3gpp-news",
+    "name": "3GPP News",
+    "type": "website",
+    "url": "https://www.3gpp.org/news-events/3gpp-news",
+    "tags": [
+      "3GPP",
+      "standard"
+    ],
+    "frequency": "daily",
+    "enabled": true,
+    "lastRunAt": "2026-06-11T02:50:15.714Z"
+  },
+  {
+    "id": "src-oran-news",
+    "name": "O-RAN Alliance News",
+    "type": "website",
+    "url": "https://www.o-ran.org/news-and-events",
+    "tags": [
+      "O-RAN",
+      "standard"
+    ],
+    "frequency": "daily",
+    "enabled": true,
+    "lastRunAt": "2026-06-11T02:50:16.976Z"
+  },
+  {
+    "id": "src-arxiv-ai-ran",
+    "name": "arXiv AI-RAN Search",
+    "type": "paper",
+    "url": "https://export.arxiv.org/api/query",
+    "tags": [
+      "AI-RAN",
+      "paper"
+    ],
+    "frequency": "daily",
+    "enabled": true,
+    "lastRunAt": "2026-06-11T02:50:17.826Z"
+  }
+]

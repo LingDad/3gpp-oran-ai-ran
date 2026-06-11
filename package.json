@@ -1,0 +1,22 @@
+{
+  "name": "3gpp-oran-ai-ran-intel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local intelligence timeline for 3GPP, O-RAN, AI-RAN, papers, and team research sources.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "sync": "node scripts/hermes_sync.js",
+    "export:pages": "node scripts/export_github_pages.js",
+    "dev": "node src/server.js",
+    "hermes:register": "node scripts/register_hermes_cron.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "express": "^4.19.2",
+    "nanoid": "^5.0.7"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

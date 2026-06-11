@@ -1,0 +1,257 @@
+[
+  {
+    "id": "item-pPVg4AIsTg9U",
+    "sourceId": "src-oran-news",
+    "title": "O-RAN News and Events",
+    "summary": "O-RAN Global PlugFest Spring 2026 Furthered Multi-vendor End-to-End Integration of Massive MIMO O-RAN-based Components · LF Networking Welcomes O-RAN Software Community as Formal Project, Deepening Open RAN Ecosystem Collaboration · O-RAN ALLIANCE Completed its Specification Release 5 (O-RAN-R005) · The journey to 6G is not about waiting for 2029 - it is about making the right decisions today! · O-RAN White Papers and Resources",
+    "originalUrl": "https://www.o-ran.org/news-and-events",
+    "publishedAt": "2026-06-11T02:50:16.972Z",
+    "capturedAt": "2026-06-11T02:50:16.973Z",
+    "type": "standard",
+    "tags": [
+      "O-RAN",
+      "standard"
+    ],
+    "contentHash": "88470e10a126f1fc1c5065306c643a4a62d86da08e7fdcea288139447a0d5355"
+  },
+  {
+    "id": "item-iWe4awPFurCo",
+    "sourceId": "src-3gpp-news",
+    "title": "Japan hosts TSGs#111 in Fukuoka February 13, 2026",
+    "summary": "",
+    "originalUrl": "https://www.3gpp.org/news-events/3gpp-news/fukuoka-march26",
+    "publishedAt": "2026-06-11T02:45:53.659Z",
+    "capturedAt": "2026-06-11T02:45:53.661Z",
+    "type": "standard",
+    "tags": [
+      "3GPP",
+      "standard"
+    ],
+    "contentHash": "15df15267d78c7a0afc1f756d9c20124f8eb2307582d723fa61e1d65e9e68002"
+  },
+  {
+    "id": "item-VDM87SabPiTK",
+    "sourceId": "src-3gpp-news",
+    "title": "RAN Working Groups in Goteborg February 11, 2026",
+    "summary": "",
+    "originalUrl": "https://www.3gpp.org/news-events/3gpp-news/goteborg-ran-2027",
+    "publishedAt": "2026-06-11T02:45:53.659Z",
+    "capturedAt": "2026-06-11T02:45:53.661Z",
+    "type": "standard",
+    "tags": [
+      "3GPP",
+      "standard"
+    ],
+    "contentHash": "c62cbf0ebe554eadaec292568fca285949773734f164e46a125f597b79a559e3"
+  },
+  {
+    "id": "item-vGD1mS5rUPo4",
+    "sourceId": "src-3gpp-news",
+    "title": "News & Events",
+    "summary": "",
+    "originalUrl": "https://www.3gpp.org/news-events",
+    "publishedAt": "2026-06-11T02:45:53.658Z",
+    "capturedAt": "2026-06-11T02:45:53.660Z",
+    "type": "standard",
+    "tags": [
+      "3GPP",
+      "standard"
+    ],
+    "contentHash": "c309a83da5e61ee28e47b0ea01bedc4a76654af67c5ac16525bd0db78f16e09e"
+  },
+  {
+    "id": "item-TZU0tYqiVITH",
+    "sourceId": "src-3gpp-news",
+    "title": "Timeline for Release 21",
+    "summary": "Jun 09, 2026 3GPP has today set a date for the approval of the first 6G standards from the project. Read More ...",
+    "originalUrl": "https://www.3gpp.org/news-events/3gpp-news/rel21-timeline",
+    "publishedAt": "2026-06-11T02:45:53.658Z",
+    "capturedAt": "2026-06-11T02:45:53.661Z",
+    "type": "standard",
+    "tags": [
+      "3GPP",
+      "standard"
+    ],
+    "contentHash": "e275ba9eb3915cd0fb1da518393c1aebf2bdbb8ecd44889338e12aad0c13a8cb"
+  },
+  {
+    "id": "item-NzYnUseOQRPP",
+    "sourceId": "src-3gpp-news",
+    "title": "ATIS insights into work on Rel-20",
+    "summary": "Apr 14, 2026 The ATIS Webinar is well worth a watch. Three experts took us through what we already know about 3GPP Release 20 - 6G Technology Studies. Read More ...",
+    "originalUrl": "https://www.3gpp.org/news-events/3gpp-news/rel-20-webinar",
+    "publishedAt": "2026-06-11T02:45:53.658Z",
+    "capturedAt": "2026-06-11T02:45:53.661Z",
+    "type": "standard",
+    "tags": [
+      "3GPP",
+      "standard"
+    ],
+    "contentHash": "abe95db940d4819d9e94004f20058924d845b3eb72ffc8eb066ab23223125763"
+  },
+  {
+    "id": "item-YvAHEnxKxgmK",
+    "sourceId": "src-3gpp-news",
+    "title": "First study, new generation March 23, 2026",
+    "summary": "",
+    "originalUrl": "https://www.3gpp.org/news-events/3gpp-news/fukuoka-tsg111",
+    "publishedAt": "2026-06-11T02:45:53.658Z",
+    "capturedAt": "2026-06-11T02:45:53.661Z",
+    "type": "standard",
+    "tags": [
+      "3GPP",
+      "standard"
+    ],
+    "contentHash": "72e6e65fa72fa9bebbbc1e839bb58227f8a155b8d87d25eb034e305ceaada139"
+  },
+  {
+    "id": "item-OJk_fLVFDcU8",
+    "sourceId": "src-3gpp-news",
+    "title": "Singapore prepares for TSGs#112 March 16, 2026",
+    "summary": "",
+    "originalUrl": "https://www.3gpp.org/news-events/3gpp-news/singapore-1",
+    "publishedAt": "2026-06-11T02:45:53.658Z",
+    "capturedAt": "2026-06-11T02:45:53.661Z",
+    "type": "standard",
+    "tags": [
+      "3GPP",
+      "standard"
+    ],
+    "contentHash": "9726f088d793bcece01a3446fc9059b34d5a3fe05fc8d3b0ca1fdf5967f02279"
+  },
+  {
+    "id": "item-PdDZtO655IjD",
+    "sourceId": "src-3gpp-news",
+    "title": "2025 Excellence rewarded at Working Groups February 19, 2026",
+    "summary": "",
+    "originalUrl": "https://www.3gpp.org/news-events/3gpp-news/2025-awards",
+    "publishedAt": "2026-06-11T02:45:53.658Z",
+    "capturedAt": "2026-06-11T02:45:53.661Z",
+    "type": "standard",
+    "tags": [
+      "3GPP",
+      "standard"
+    ],
+    "contentHash": "3a31888d443f51cfa81b4133bddaece68637acd8e0f96238765882713684dd60"
+  },
+  {
+    "id": "item-FMui8dwjwPpU",
+    "sourceId": "src-arxiv-ai-ran",
+    "title": "AI-Native Closed-Loop Security for 6G-Enabled Cyber-Physical Systems: From Edge Detection to Network-Wide Mitigation",
+    "summary": "In sixth-generation (6G) networks, billions of cyber-physical systems (CPSs) - autonomous vehicles, smart grids, industrial robots, and remote-surgical equipment - will run over ultra-reliable low-latency slices, collapsing the gap between a remote breach and physical harm to milliseconds, a budget perimeter firewalls and centralised security operations centres cannot meet. This survey reframes 6G CPS security as a closed-loop, AI-native pipeline that senses at the multi-access edge computing (MEC) tier, using minute-scale call-detail records (CDRs) for baseline learning and sub-millisecond RAN/Open-RAN (O-RAN) telemetry for the latency-critical path. It decides locally with compressed deep models, mitigates ne",
+    "originalUrl": "https://arxiv.org/abs/2606.08173v1",
+    "publishedAt": "2026-06-06T13:36:59.000Z",
+    "capturedAt": "2026-06-11T02:45:56.099Z",
+    "type": "paper",
+    "tags": [
+      "AI-RAN",
+      "paper"
+    ],
+    "contentHash": "45ba865fac697f696e4d53efb0795945e91e2cd3dc3dc4dfd21be6ee4348066e"
+  },
+  {
+    "id": "item-8GpV9SJrkZMU",
+    "sourceId": "src-arxiv-ai-ran",
+    "title": "DIFFRACT: Neuralized Utility Maximization for Wireless Networks by Differentiable Programming",
+    "summary": "Next-generation wireless networks, including satellite-to-Open RAN systems, demand agile and intelligent resource management capable of handling dynamic multi-user interference under stochastic quality of service constraints. This paper introduces DIFFRACT, a neuralized utility maximization framework that leverages differentiable programming to integrate deep learning with optimization in wireless networks. Central to our approach is the exploitation of the mathematical structure of standard interference functions, which are foundational in wireless power control. By developing a duality theory for these functions, we map iterative interference management algorithms into differentiable neural network architectu",
+    "originalUrl": "https://arxiv.org/abs/2606.07114v1",
+    "publishedAt": "2026-06-05T10:09:09.000Z",
+    "capturedAt": "2026-06-11T02:45:56.099Z",
+    "type": "paper",
+    "tags": [
+      "AI-RAN",
+      "paper"
+    ],
+    "contentHash": "8cd226a19c6be983553a8acd8dcdc317a7d86aacf5b07aaf9d8b09910c738de3"
+  },
+  {
+    "id": "item-ljRzyO-YnohH",
+    "sourceId": "src-arxiv-ai-ran",
+    "title": "Explainable Runtime Dependency Tracking for AI-RAN Conflict Monitoring",
+    "summary": "Future AI-integrated Radio Access Networks (AI-RAN) will combine open programmability with learning-enabled xApps, rApps, and control functions that act on shared parameters and key performance indicators (KPIs). For conflict monitoring, it is not enough to know which applications are deployed; the system must also know whether the parameter--KPI dependencies assumed by runtime diagnosis remain valid under the current operating regime. This paper studies a lightweight monitoring primitive for that purpose: tracking an interpretable dependency representation from streaming telemetry events. We represent active dependencies by a Boolean matrix and use Boolean matrix multiplication to check whether recent paramete",
+    "originalUrl": "https://arxiv.org/abs/2606.06663v1",
+    "publishedAt": "2026-06-04T19:21:32.000Z",
+    "capturedAt": "2026-06-11T02:45:56.099Z",
+    "type": "paper",
+    "tags": [
+      "AI-RAN",
+      "paper"
+    ],
+    "contentHash": "81bb737a2b9d3884a64e04649663349524b7d41e39eb52e9d1c23acfec4bb9e8"
+  },
+  {
+    "id": "item-BJWGLW-6dgeN",
+    "sourceId": "src-arxiv-ai-ran",
+    "title": "Event Detection for Parameter-to-KPI Dependency Learning for AI-RAN",
+    "summary": "Next-generation wireless networks are expected to rely on multiple concurrent AI-driven control functions that optimize different network objectives simultaneously, particularly in AI-integrated and open radio access network architectures such as AI Radio Access Network (AI-RAN) and Open Radio Access Network (O-RAN). When these functions interact, they can interfere with one another in ways that are difficult to detect from raw network data alone. A key missing piece for managing such interactions is a reliable, interpretable dependency structure that captures which control parameters are actively influencing which network performance outcomes at any given time. This paper focuses on the event-detection step ne",
+    "originalUrl": "https://arxiv.org/abs/2606.06459v1",
+    "publishedAt": "2026-06-04T17:50:39.000Z",
+    "capturedAt": "2026-06-11T02:45:56.099Z",
+    "type": "paper",
+    "tags": [
+      "AI-RAN",
+      "paper"
+    ],
+    "contentHash": "056d625a345ef276156a29266a392bc7f063eda4a5a6a5bc586e25562ecf99d5"
+  },
+  {
+    "id": "item-HOpTsSQXIAVc",
+    "sourceId": "src-arxiv-ai-ran",
+    "title": "DAST: A VLM-LLM Framework for Cross-Interface Anomaly Detection in O-RAN",
+    "summary": "O-RAN enables a disaggregated baseband stack with programmable functions that communicate over standardized open interfaces. The same openness that enables multi-vendor composition also expands the attack surface across logically decoupled tiers that make up the compute continuum. Among these threats, Denial-of-Service and performance-degradation attacks, which account for the majority of catalogued O-RAN threats, are particularly difficult to detect. Traditional Time-Series Anomaly Detection (TSAD) methods fail in this new regime where labelled baselines are scarce, threats evolve faster than detectors can be retrained, and the high-dimensional multivariate telemetry overwhelms monolithic inference models. To",
+    "originalUrl": "https://arxiv.org/abs/2606.06261v1",
+    "publishedAt": "2026-06-04T15:05:04.000Z",
+    "capturedAt": "2026-06-11T02:45:56.099Z",
+    "type": "paper",
+    "tags": [
+      "AI-RAN",
+      "paper"
+    ],
+    "contentHash": "bffa46619398eb9bdac93f8c28d6ffa0a4fbbb4a83cd5bda83a8afaee12103fb"
+  },
+  {
+    "id": "item-B_Lg2bJKhkkq",
+    "sourceId": "src-arxiv-ai-ran",
+    "title": "BeGREEN Intelligent Plane for AI-driven Energy Efficient O-RAN management",
+    "summary": "Cellular networks are undergoing a revolutionary transform with the advent of O-RAN architectures and AI/ML solutions. O-RAN's Non-Real-Time and Near-Real Time RAN Intelligent Controllers open the door to the implementation of automated control-loops that can provide RAN optimisations in numerous scenarios and use cases, and which can be further empowered by AI-driven approaches. Energetic sustainability has raised as one of the main optimisations targets due to the impact of mobile networks on global energy consumption. To this end, the BeGREEN project aims at enhancing the energy efficiency of beyond 5G networks by defining novel AI/ML-based methods at RAN and edge infrastructure. This paper presents BeGREEN",
+    "originalUrl": "https://arxiv.org/abs/2606.05747v1",
+    "publishedAt": "2026-06-04T06:19:47.000Z",
+    "capturedAt": "2026-06-11T02:45:56.099Z",
+    "type": "paper",
+    "tags": [
+      "AI-RAN",
+      "paper"
+    ],
+    "contentHash": "92995a79c8d5fb38049bbc603e097ae4ae88f67860b73d96303ec9514d5053d9"
+  },
+  {
+    "id": "item-FCov0qwZrHTF",
+    "sourceId": "src-arxiv-ai-ran",
+    "title": "A Practical AI-Driven Strategy for Cell On/Off Switching under Adaptable QoS Constraints",
+    "summary": "The rapid expansion of 5G networks has intensified concerns over their sustainability, as denser Radio Access Network (RAN) deployments have increased overall power consumption. Although numerous studies have examined energy-efficient cell on/off switching, few have focused on approaches capable of dynamically adapting to operator-defined Quality of Service (QoS) requirements. In this paper, we propose a Long Short Term Memory (LSTM)based strategy, trained using a dataset from a European Mobile Network Operator (MNO), that enforces both target throughput levels and outage-tolerance constraints. Unlike previous approaches, our model adapts to different QoS requirements by tuning a decision threshold at inference",
+    "originalUrl": "https://arxiv.org/abs/2606.05019v1",
+    "publishedAt": "2026-06-03T15:42:36.000Z",
+    "capturedAt": "2026-06-11T02:45:56.099Z",
+    "type": "paper",
+    "tags": [
+      "AI-RAN",
+      "paper"
+    ],
+    "contentHash": "059dfc2a06c91c5b06b36c204da27d9f15091086ac50574a03b3543f7d7ae3c8"
+  },
+  {
+    "id": "item-hQ6f48Ow8UP5",
+    "sourceId": "src-arxiv-ai-ran",
+    "title": "COSMO: O-RAN-Based Service Management and Orchestration for Cross-Technology Multi-Tenant Radio Access Networks",
+    "summary": "The evolution toward 6G networks envisions a heterogeneous Radio Access Network (RAN) comprising diverse access technologies, such as private 5G, public 4G/5G, and Wi-Fi, managed by multiple stakeholders. While considerable research effort has been devoted to O-RAN-based frameworks enabling rApp and xApp implementation and validation, few works provide integrated support for cross-technology RAN orchestration, end-to-end multi-tenancy, and a unified subset of SMO functionalities, including Non-RT RIC components. This paper introduces COSMO, a novel RAN Service Management and Orchestration platform designed to support heterogeneous 3GPP (5G NR, LTE) and non-3GPP (Wi-Fi) access networks. COSMO enables cross-techn",
+    "originalUrl": "https://arxiv.org/abs/2606.05012v1",
+    "publishedAt": "2026-06-03T15:31:58.000Z",
+    "capturedAt": "2026-06-11T02:45:56.099Z",
+    "type": "paper",
+    "tags": [
+      "AI-RAN",
+      "paper"
+    ],
+    "contentHash": "51537bc518d7583880fd864ccaffadbffba22244ab1910197a65368550fa8496"
+  }
+]
