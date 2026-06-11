@@ -7,6 +7,7 @@
   "scripts": {
     "start": "node src/server.js",
     "sync": "node scripts/hermes_sync.js",
+    "enrich:summaries": "node scripts/enrich_summaries.js",
     "export:pages": "node scripts/export_github_pages.js",
     "dev": "node src/server.js",
     "hermes:register": "node scripts/register_hermes_cron.js"

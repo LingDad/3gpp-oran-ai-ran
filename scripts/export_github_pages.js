@@ -23,7 +23,11 @@ for (const file of ['styles.css', 'app.js']) {
 }
 
 const [items, sources, hermes] = await Promise.all([readItems(), readSources(), readHermesConfig()]);
-await fs.writeFile(path.join(docsDir, 'items.json'), `${JSON.stringify(items, null, 2)}\n`, 'utf8');
+const exportItems = items.map((item) => ({
+  ...item,
+  summary: ensureSummary(item)
+}));
+await fs.writeFile(path.join(docsDir, 'items.json'), `${JSON.stringify(exportItems, null, 2)}\n`, 'utf8');
 await fs.writeFile(path.join(docsDir, 'sources.json'), `${JSON.stringify(publicSources(sources), null, 2)}\n`, 'utf8');
 await fs.writeFile(
   path.join(docsDir, 'hermes-status.json'),
@@ -40,7 +44,7 @@ await fs.writeFile(
   'utf8'
 );
 
-console.log(`Exported ${items.length} items and ${sources.length} sources to ${docsDir}`);
+console.log(`Exported ${exportItems.length} items and ${sources.length} sources to ${docsDir}`);
 
 function publicSources(sources) {
   return sources.map(({ id, name, type, url, tags, frequency, enabled, lastRunAt }) => ({
@@ -53,4 +57,9 @@ function publicSources(sources) {
     enabled,
     lastRunAt
   }));
+}
+
+function ensureSummary(item) {
+  if (item.summary && item.summary !== '暂无摘要' && item.summary.trim().length >= 20) return item.summary;
+  return `这条资讯来自 ${item.sourceId || '团队来源'}，主题为“${item.title}”。请关注其与通信标准、O-RAN、AI-RAN 或研究论文跟踪之间的关联。`;
 }

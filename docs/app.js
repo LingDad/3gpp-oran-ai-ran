@@ -102,8 +102,8 @@ async function runLocalSync() {
 
 function renderTimeline() {
   els.summaryLine.textContent = state.canManage
-    ? `${state.items.length} 条资讯 · ${state.sources.length} 个 source`
-    : `${state.items.length} 条资讯 · 浏览器侧搜索 · 静态展示`;
+    ? `${state.items.length} news`
+    : `${state.items.length} news`;
   els.timeline.innerHTML = '';
   if (!state.items.length) {
     els.timeline.innerHTML = '<div class="empty">暂无资讯。可以添加 source 后点击“本地同步”，或注册 Hermes cron 后点击“Hermes Run”。</div>';
@@ -118,14 +118,15 @@ function renderTimeline() {
       <div class="card-body">
         <div class="card-head">
           <div>
-            <div class="meta">${formatDate(item.publishedAt)} · ${escapeHtml(source?.name || item.sourceId || 'Unknown')}</div>
+            <div class="meta">${formatDate(item.publishedAt)}</div>
             <h3>${escapeHtml(item.title)}</h3>
           </div>
           <a class="link" href="${escapeAttr(item.originalUrl)}" target="_blank" rel="noreferrer">原文链接</a>
         </div>
-        <p>${escapeHtml(item.summary || '暂无摘要')}</p>
+        <p>${escapeHtml(item.summary || buildFallbackSummary(item))}</p>
         <div class="badges">
           <span class="badge type">${escapeHtml(typeName(item.type))}</span>
+          <span class="badge source">${escapeHtml(source?.name || item.sourceId || 'Unknown')}</span>
           ${(item.tags || []).map((tag) => `<span class="badge">${escapeHtml(tag)}</span>`).join('')}
         </div>
       </div>
@@ -161,7 +162,7 @@ function renderMode() {
   document.body.classList.toggle('static-page', !state.canManage);
   applySidebarPreference();
   if (!state.canManage) {
-    els.summaryLine.textContent = `${state.items.length} 条资讯 · 浏览器侧搜索 · 静态展示`;
+    els.summaryLine.textContent = `${state.items.length} news`;
   }
 }
 
@@ -191,6 +192,10 @@ function matchesFilters(item) {
   const sourceName = state.sources.find((candidate) => candidate.id === item.sourceId)?.name || '';
   const haystack = [item.title, item.summary, item.originalUrl, sourceName, ...(item.tags || [])].join(' ').toLowerCase();
   return haystack.includes(q);
+}
+
+function buildFallbackSummary(item) {
+  return `This item covers ${item.title} and is included for standards and research tracking across 3GPP, O-RAN, and AI-RAN topics.`;
 }
 
 function toggleSidebar() {

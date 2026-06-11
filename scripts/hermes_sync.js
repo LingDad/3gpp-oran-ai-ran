@@ -5,6 +5,7 @@ import { ensureStorage } from '../src/storage.js';
 await ensureStorage();
 
 const result = await syncAllSources();
+await import('./enrich_summaries.js');
 await import('./export_github_pages.js');
 const failed = result.results.filter((item) => item.status !== 'ok');
 
