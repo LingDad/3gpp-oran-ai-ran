@@ -83,12 +83,21 @@ button:focus {
 
 .brand {
   display: flex;
-  gap: 12px;
   align-items: center;
+  justify-content: space-between;
+  gap: 12px;
   margin-bottom: 22px;
 }
 
+.brand-main {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 12px;
+}
+
 .brand-mark {
+  flex: 0 0 auto;
   display: grid;
   width: 42px;
   height: 42px;
@@ -97,6 +106,10 @@ button:focus {
   background: var(--accent);
   color: #fff;
   font-weight: 800;
+}
+
+.brand-copy {
+  min-width: 0;
 }
 
 .brand h1,
@@ -109,6 +122,35 @@ button:focus {
 
 .brand h1 {
   font-size: 19px;
+}
+
+.sidebar-toggle {
+  width: 34px;
+  min-width: 34px;
+  padding: 0;
+  background: var(--surface);
+  color: var(--accent);
+}
+
+.shell.sidebar-collapsed {
+  grid-template-columns: 66px minmax(0, 1fr);
+}
+
+.shell.sidebar-collapsed .sidebar {
+  padding: 16px 10px;
+}
+
+.shell.sidebar-collapsed .brand {
+  flex-direction: column;
+}
+
+.shell.sidebar-collapsed .brand-copy,
+.shell.sidebar-collapsed .panel {
+  display: none;
+}
+
+.shell.sidebar-collapsed .sidebar-toggle {
+  width: 42px;
 }
 
 .brand p,
@@ -295,9 +337,30 @@ form {
     grid-template-columns: 1fr;
   }
 
+  .shell.sidebar-collapsed {
+    grid-template-columns: 1fr;
+  }
+
   .sidebar {
     border-right: 0;
     border-bottom: 1px solid var(--line);
+  }
+
+  .shell.sidebar-collapsed .sidebar {
+    padding: 22px;
+  }
+
+  .shell.sidebar-collapsed .brand {
+    flex-direction: row;
+  }
+
+  .shell.sidebar-collapsed .brand-copy,
+  .shell.sidebar-collapsed .panel {
+    display: block;
+  }
+
+  .sidebar-toggle {
+    display: none;
   }
 
   .main {

@@ -9,9 +9,7 @@ const state = {
 
 const els = {
   searchInput: document.querySelector('#searchInput'),
-  sourceFilter: document.querySelector('#sourceFilter'),
-  typeFilter: document.querySelector('#typeFilter'),
-  tagFilter: document.querySelector('#tagFilter'),
+  sidebarToggle: document.querySelector('#sidebarToggle'),
   sourceForm: document.querySelector('#sourceForm'),
   timeline: document.querySelector('#timeline'),
   summaryLine: document.querySelector('#summaryLine'),
@@ -24,9 +22,7 @@ const els = {
 await refreshAll();
 
 els.searchInput.addEventListener('input', debounce(loadItems, 250));
-els.sourceFilter.addEventListener('change', loadItems);
-els.typeFilter.addEventListener('change', loadItems);
-els.tagFilter.addEventListener('change', loadItems);
+els.sidebarToggle.addEventListener('click', toggleSidebar);
 els.refreshButton.addEventListener('click', runHermes);
 els.hermesRunButton.addEventListener('click', runHermes);
 els.localSyncButton.addEventListener('click', runLocalSync);
@@ -41,7 +37,6 @@ async function refreshAll() {
 
 async function loadSources() {
   state.sources = await fetchFirstJson(state.canManage ? ['/api/sources', 'sources.json'] : ['sources.json', '/api/sources'], []);
-  renderSourceFilters();
 }
 
 async function loadHermes() {
@@ -105,29 +100,6 @@ async function runLocalSync() {
   });
 }
 
-function renderSourceFilters() {
-  const current = els.sourceFilter.value;
-  els.sourceFilter.innerHTML = '<option value="">全部来源</option>';
-  for (const source of state.sources) {
-    const option = document.createElement('option');
-    option.value = source.id;
-    option.textContent = source.name;
-    els.sourceFilter.append(option);
-  }
-  els.sourceFilter.value = current;
-
-  const tags = [...new Set(state.sources.flatMap((source) => source.tags || []))].sort();
-  const currentTag = els.tagFilter.value;
-  els.tagFilter.innerHTML = '<option value="">全部标签</option>';
-  for (const tag of tags) {
-    const option = document.createElement('option');
-    option.value = tag;
-    option.textContent = tag;
-    els.tagFilter.append(option);
-  }
-  els.tagFilter.value = currentTag;
-}
-
 function renderTimeline() {
   els.summaryLine.textContent = state.canManage
     ? `${state.items.length} 条资讯 · ${state.sources.length} 个 source`
@@ -187,6 +159,7 @@ async function detectManagementApi() {
 
 function renderMode() {
   document.body.classList.toggle('static-page', !state.canManage);
+  applySidebarPreference();
   if (!state.canManage) {
     els.summaryLine.textContent = `${state.items.length} 条资讯 · 浏览器侧搜索 · 静态展示`;
   }
@@ -214,16 +187,26 @@ async function fetchJson(url, options) {
 
 function matchesFilters(item) {
   const q = els.searchInput.value.toLowerCase().trim();
-  const source = els.sourceFilter.value;
-  const type = els.typeFilter.value;
-  const tag = els.tagFilter.value;
-  if (source && item.sourceId !== source) return false;
-  if (type && item.type !== type) return false;
-  if (tag && !(item.tags || []).includes(tag)) return false;
   if (!q) return true;
   const sourceName = state.sources.find((candidate) => candidate.id === item.sourceId)?.name || '';
   const haystack = [item.title, item.summary, item.originalUrl, sourceName, ...(item.tags || [])].join(' ').toLowerCase();
   return haystack.includes(q);
+}
+
+function toggleSidebar() {
+  const shell = document.querySelector('.shell');
+  const collapsed = !shell.classList.contains('sidebar-collapsed');
+  localStorage.setItem('ran-intel-sidebar-collapsed', collapsed ? '1' : '0');
+  applySidebarPreference();
+}
+
+function applySidebarPreference() {
+  const shell = document.querySelector('.shell');
+  const collapsed = localStorage.getItem('ran-intel-sidebar-collapsed') === '1';
+  shell.classList.toggle('sidebar-collapsed', collapsed);
+  els.sidebarToggle.textContent = collapsed ? '>' : '<';
+  els.sidebarToggle.title = collapsed ? '展开侧边栏' : '收起侧边栏';
+  els.sidebarToggle.setAttribute('aria-label', els.sidebarToggle.title);
 }
 
 async function buttonWork(buttons, text, fn) {
